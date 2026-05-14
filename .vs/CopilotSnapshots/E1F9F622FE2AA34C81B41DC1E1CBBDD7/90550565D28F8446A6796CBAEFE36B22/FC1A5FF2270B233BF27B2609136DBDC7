@@ -1,0 +1,13 @@
+﻿# BankApp.api - Prueba técnica
+
+Proyecto demo para evaluación técnica. Usa .NET 9, Dapper y MySQL.
+
+Instrucciones rápidas:
+
+1. Levantar con docker-compose: docker-compose up --build
+2. Ejecutar scripts en la DB (`database/001_schema.sql` y `database/002_seed.sql`) o dejar que el contenedor los ejecute si adaptas entrypoint.
+3. API disponible en http://localhost:5000
+
+Decisiones técnicas:
+- MySQL para compatibilidad con pruebas locales.
+- Dapper para acceso simple y controlado a SQL.

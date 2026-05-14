@@ -1,0 +1,20 @@
+2026-05-13 16:50:32.277 -04:00 [INF] Logs directory ensured: C:\Users\Victo\source\repos\BankApp.api\BankApp.api\bin\Debug\net9.0\logs
+2026-05-13 16:50:32.882 -04:00 [INF] Now listening on: http://localhost:5000
+2026-05-13 16:50:32.895 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-13 16:50:32.899 -04:00 [INF] Hosting environment: Development
+2026-05-13 16:50:32.903 -04:00 [INF] Content root path: C:\Users\Victo\source\repos\BankApp.api\BankApp.api
+2026-05-13 16:50:36.776 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/v1/transfers?customerId=cust_demo_01&page=1&pageSize=1 - null null
+2026-05-13 16:50:36.855 -04:00 [INF] Executing endpoint 'BankApp.api.Controllers.TransfersController.GetList (BankApp.api)'
+2026-05-13 16:50:36.902 -04:00 [INF] Route matched with {action = "GetList", controller = "Transfers"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetList(System.String, System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], System.String, Int32, Int32) on controller BankApp.api.Controllers.TransfersController (BankApp.api).
+2026-05-13 16:50:38.279 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Collections.Generic.IEnumerable`1[[BankApp.api.Domain.Entities.Transfer, BankApp.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType3`3[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], BankApp.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-13 16:50:38.364 -04:00 [INF] Executed action BankApp.api.Controllers.TransfersController.GetList (BankApp.api) in 1443.8659ms
+2026-05-13 16:50:38.391 -04:00 [INF] Executed endpoint 'BankApp.api.Controllers.TransfersController.GetList (BankApp.api)'
+2026-05-13 16:50:38.399 -04:00 [INF] HTTP GET /api/v1/transfers responded 200 in 1547.8162 ms
+2026-05-13 16:50:38.411 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/v1/transfers?customerId=cust_demo_01&page=1&pageSize=1 - 200 null application/json; charset=utf-8 1639.4755ms
+2026-05-13 18:09:27.701 -04:00 [INF] Logs directory ensured: C:\Users\Victo\source\repos\BankApp.api\BankApp.api\bin\Debug\net9.0\logs
+2026-05-13 18:09:28.569 -04:00 [INF] Now listening on: http://localhost:5246
+2026-05-13 18:09:28.577 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-13 18:09:28.580 -04:00 [INF] Hosting environment: Development
+2026-05-13 18:09:28.582 -04:00 [INF] Content root path: C:\Users\Victo\source\repos\BankApp.api\BankApp.api
+2026-05-13 18:09:32.917 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5246/swagger/index.html - null null
+2026-05-13 18:09:33.066 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5246/swagger/index.html - 200 null text/html;charset=utf-8 150.0595ms

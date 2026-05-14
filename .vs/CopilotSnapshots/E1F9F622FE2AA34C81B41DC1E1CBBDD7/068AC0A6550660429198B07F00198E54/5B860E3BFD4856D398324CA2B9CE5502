@@ -1,0 +1,23 @@
+﻿var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddControllers();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+builder.Services.AddSingleton<BankApp.api.Infrastructure.Persistence.DbConnectionFactory>();
+builder.Services.AddScoped<BankApp.api.Infrastructure.Repositories.IBeneficiaryRepository, BankApp.api.Infrastructure.Repositories.BeneficiaryRepository>();
+builder.Services.AddScoped<BankApp.api.Application.Services.BeneficiaryService>();
+
+var app = builder.Build();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseAuthorization();
+
+app.MapControllers();
+
+app.Run();

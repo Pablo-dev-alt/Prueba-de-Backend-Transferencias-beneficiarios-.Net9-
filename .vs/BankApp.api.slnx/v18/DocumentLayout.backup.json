@@ -1,0 +1,650 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\application\\exceptions\\concurrencyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:application\\exceptions\\concurrencyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\database\\002_seed.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:database\\002_seed.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\database\\001_schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:database\\001_schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\BankApp.api.Tests.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\BankApp.api.Tests\\BankApp.api.Tests.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\TransferServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\BankApp.api.Tests\\TransferServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\TransferServiceIdempotencyTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\BankApp.api.Tests\\TransferServiceIdempotencyTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\TransferServiceDailyLimitTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\BankApp.api.Tests\\TransferServiceDailyLimitTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\BeneficiaryConcurrencyTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\BankApp.api.Tests\\BeneficiaryConcurrencyTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\bankapp.api\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:bankapp.api\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\bankapp.api\\controllers\\beneficiariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:bankapp.api\\controllers\\beneficiariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\bankapp.api\\controllers\\transferscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:bankapp.api\\controllers\\transferscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\infrastructure\\persistence\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:infrastructure\\persistence\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\infrastructure\\repositories\\transferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:infrastructure\\repositories\\transferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\infrastructure\\repositories\\itransferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:infrastructure\\repositories\\itransferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\infrastructure\\repositories\\ibeneficiaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:infrastructure\\repositories\\ibeneficiaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\infrastructure\\repositories\\beneficiaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:infrastructure\\repositories\\beneficiaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\infrastructure\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:infrastructure\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\application\\services\\transferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:application\\services\\transferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\application\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:application\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\bankapp.api\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:bankapp.api\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\bankapp.api\\requests.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:bankapp.api\\requests.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\infrastructure\\repositories\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:infrastructure\\repositories\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\application\\dtos\\transfercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:application\\dtos\\transfercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\bankapp.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:bankapp.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\application\\dtos\\beneficiarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:application\\dtos\\beneficiarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\application\\dtos\\beneficiaryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:application\\dtos\\beneficiaryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\application\\dtos\\transferdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:application\\dtos\\transferdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\application\\dtos\\beneficiarycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:application\\dtos\\beneficiarycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\domain\\entities\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:domain\\entities\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\bankapp.api\\bankapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:bankapp.api\\bankapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\bankapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:bankapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|c:\\users\\victo\\source\\repos\\bankapp.api\\domain\\entities\\transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BD52A9-7563-724E-647A-85B8A5CA5D1F}|BankApp.api\\BankApp.api.csproj|solutionrelative:domain\\entities\\transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConcurrencyException.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\Exceptions\\ConcurrencyException.cs",
+              "RelativeDocumentMoniker": "Application\\Exceptions\\ConcurrencyException.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\Exceptions\\ConcurrencyException.cs",
+              "RelativeToolTip": "Application\\Exceptions\\ConcurrencyException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:45:50.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "BankApp.api\\Controllers\\AccountsController.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "BankApp.api\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:28:09.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BeneficiariesController.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Controllers\\BeneficiariesController.cs",
+              "RelativeDocumentMoniker": "BankApp.api\\Controllers\\BeneficiariesController.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Controllers\\BeneficiariesController.cs",
+              "RelativeToolTip": "BankApp.api\\Controllers\\BeneficiariesController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:24:05.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TransfersController.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Controllers\\TransfersController.cs",
+              "RelativeDocumentMoniker": "BankApp.api\\Controllers\\TransfersController.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Controllers\\TransfersController.cs",
+              "RelativeToolTip": "BankApp.api\\Controllers\\TransfersController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAA8wDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:50:12.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Persistence\\DbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\DbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Persistence\\DbConnectionFactory.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\DbConnectionFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:17:54.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TransferRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\TransferRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\TransferRepository.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\TransferRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\TransferRepository.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAqwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:49:38.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ITransferRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\ITransferRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\ITransferRepository.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\ITransferRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\ITransferRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:49:11.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IBeneficiaryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\IBeneficiaryRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\IBeneficiaryRepository.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\IBeneficiaryRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\IBeneficiaryRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAArwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:23:32.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BeneficiaryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\BeneficiaryRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\BeneficiaryRepository.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\BeneficiaryRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\BeneficiaryRepository.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAmwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:23:42.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\AccountRepository.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\AccountRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\AccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:49:18.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TransferService.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\Services\\TransferService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\TransferService.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\Services\\TransferService.cs",
+              "RelativeToolTip": "Application\\Services\\TransferService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAASwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:50:02.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BeneficiaryService.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\Services\\BeneficiaryService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\BeneficiaryService.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\Services\\BeneficiaryService.cs",
+              "RelativeToolTip": "Application\\Services\\BeneficiaryService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAqwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:23:54.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Domain\\Entities\\Account.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Account.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Domain\\Entities\\Account.cs",
+              "RelativeToolTip": "Domain\\Entities\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:17:40.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TransferServiceIdempotencyTests.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\TransferServiceIdempotencyTests.cs",
+              "RelativeDocumentMoniker": "tests\\BankApp.api.Tests\\TransferServiceIdempotencyTests.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\TransferServiceIdempotencyTests.cs",
+              "RelativeToolTip": "tests\\BankApp.api.Tests\\TransferServiceIdempotencyTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:43:10.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TransferServiceDailyLimitTests.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\TransferServiceDailyLimitTests.cs",
+              "RelativeDocumentMoniker": "tests\\BankApp.api.Tests\\TransferServiceDailyLimitTests.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\TransferServiceDailyLimitTests.cs",
+              "RelativeToolTip": "tests\\BankApp.api.Tests\\TransferServiceDailyLimitTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:43:59.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BeneficiaryConcurrencyTests.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\BeneficiaryConcurrencyTests.cs",
+              "RelativeDocumentMoniker": "tests\\BankApp.api.Tests\\BeneficiaryConcurrencyTests.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\BeneficiaryConcurrencyTests.cs",
+              "RelativeToolTip": "tests\\BankApp.api.Tests\\BeneficiaryConcurrencyTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:47:34.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-13T19:35:19.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransferServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\TransferServiceTests.cs",
+              "RelativeDocumentMoniker": "tests\\BankApp.api.Tests\\TransferServiceTests.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\TransferServiceTests.cs",
+              "RelativeToolTip": "tests\\BankApp.api.Tests\\TransferServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:25:43.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BankApp.api.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\BankApp.api.Tests.csproj",
+              "RelativeDocumentMoniker": "tests\\BankApp.api.Tests\\BankApp.api.Tests.csproj",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\tests\\BankApp.api.Tests\\BankApp.api.Tests.csproj",
+              "RelativeToolTip": "tests\\BankApp.api.Tests\\BankApp.api.Tests.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAABBwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T19:25:27.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": ".dockerignore",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\.dockerignore",
+              "RelativeDocumentMoniker": ".dockerignore",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\.dockerignore",
+              "RelativeToolTip": ".dockerignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-13T19:35:28.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "BankApp.api\\Middlewares\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "BankApp.api\\Middlewares\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAIBIwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:09:08.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "requests.http",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\requests.http",
+              "RelativeDocumentMoniker": "BankApp.api\\requests.http",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\requests.http",
+              "RelativeToolTip": "BankApp.api\\requests.http",
+              "ViewState": "AgIAAD4AAAAAAAAAAIBJwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-13T18:54:06.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\IAccountRepository.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Infrastructure\\Repositories\\IAccountRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:49:03.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TransferCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\TransferCreateDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\TransferCreateDto.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\TransferCreateDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\TransferCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:48:48.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "BankApp.api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\appsettings.Development.json",
+              "RelativeToolTip": "BankApp.api\\appsettings.Development.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T16:24:13.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BeneficiaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\BeneficiaryDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\BeneficiaryDto.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\BeneficiaryDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\BeneficiaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:23:28.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BeneficiaryUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\BeneficiaryUpdateDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\BeneficiaryUpdateDto.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\BeneficiaryUpdateDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\BeneficiaryUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:23:23.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TransferDto.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\TransferDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\TransferDto.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\TransferDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\TransferDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:48:57.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BeneficiaryCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\BeneficiaryCreateDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\BeneficiaryCreateDto.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Application\\DTOs\\BeneficiaryCreateDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\BeneficiaryCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:23:18.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Beneficiary.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Domain\\Entities\\Beneficiary.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Beneficiary.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Domain\\Entities\\Beneficiary.cs",
+              "RelativeToolTip": "Domain\\Entities\\Beneficiary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:17:46.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BankApp.api.csproj",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\BankApp.api.csproj",
+              "RelativeDocumentMoniker": "BankApp.api\\BankApp.api.csproj",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\BankApp.api.csproj",
+              "RelativeToolTip": "BankApp.api\\BankApp.api.csproj",
+              "ViewState": "AgIAAA4AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T16:17:21.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-05-13T16:18:16.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAcAAAAAAAAAAABBwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-13T16:18:21.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Program.cs",
+              "RelativeDocumentMoniker": "BankApp.api\\Program.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\BankApp.api\\Program.cs",
+              "RelativeToolTip": "BankApp.api\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAABBwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:18:32.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "002_seed.sql",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\database\\002_seed.sql",
+              "RelativeDocumentMoniker": "database\\002_seed.sql",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\database\\002_seed.sql",
+              "RelativeToolTip": "database\\002_seed.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-13T16:18:10.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "001_schema.sql",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\database\\001_schema.sql",
+              "RelativeDocumentMoniker": "database\\001_schema.sql",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\database\\001_schema.sql",
+              "RelativeToolTip": "database\\001_schema.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-13T16:18:03.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Transfer.cs",
+              "DocumentMoniker": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Domain\\Entities\\Transfer.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Transfer.cs",
+              "ToolTip": "C:\\Users\\Victo\\source\\repos\\BankApp.api\\Domain\\Entities\\Transfer.cs",
+              "RelativeToolTip": "Domain\\Entities\\Transfer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:17:50.815Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

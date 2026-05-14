@@ -1,0 +1,90 @@
+﻿using BankApp.api.Application.DTOs;
+using BankApp.api.Domain.Entities;
+using BankApp.api.Infrastructure.Repositories;
+using System;
+using System.Threading.Tasks;
+
+namespace BankApp.api.Application.Services
+{
+    public class TransferService
+    {
+        private readonly ITransferRepository _transferRepo;
+        private readonly IAccountRepository _accountRepo;
+        private readonly IBeneficiaryRepository _benefRepo;
+        private readonly Persistence.DbConnectionFactory _factory;
+
+        public TransferService(ITransferRepository transferRepo, IAccountRepository accountRepo, IBeneficiaryRepository benefRepo, Persistence.DbConnectionFactory factory)
+        {
+            _transferRepo = transferRepo;
+            _accountRepo = accountRepo;
+            _benefRepo = benefRepo;
+            _factory = factory;
+        }
+
+        public async Task<Transfer> CreateAsync(TransferCreateDto dto)
+        {
+            if (dto.Amount <= 0) throw new ArgumentException("Amount must be > 0");
+            if (dto.Currency != "BOB" && dto.Currency != "USD") throw new ArgumentException("Currency must be BOB or USD");
+
+            // idempotency check
+            var existing = await _transferRepo.GetByClientRequestIdAsync(dto.CustomerId, dto.ClientRequestId);
+            if (existing != null) return existing;
+
+            var account = await _accountRepo.GetByIdAsync(dto.FromAccountId);
+            if (account == null || account.CustomerId != dto.CustomerId) throw new KeyNotFoundException("From account not found or does not belong to customer");
+
+            var beneficiary = await _benefRepo.GetByIdAsync(dto.BeneficiaryId);
+            if (beneficiary == null || beneficiary.CustomerId != dto.CustomerId || !beneficiary.IsActive) throw new KeyNotFoundException("Beneficiary not found or inactive");
+
+            // limit check
+            var today = DateTime.UtcNow.Date; // server local date
+            var sum = await _transferRepo.SumCompletedAmountForDayAsync(dto.FromAccountId, dto.Currency, today);
+            decimal limit = dto.Currency == "BOB" ? 20000m : 3000m;
+            if (sum + dto.Amount > limit) throw new InvalidOperationException($"Daily limit exceeded for {dto.Currency}");
+
+            // create transfer in transaction: insert PENDING then update to COMPLETED
+            using var conn = _factory.CreateConnection();
+            conn.Open();
+            using var tx = conn.BeginTransaction();
+            try
+            {
+                var transfer = new Transfer
+                {
+                    Id = Guid.NewGuid().ToString(),
+                    CustomerId = dto.CustomerId,
+                    FromAccountId = dto.FromAccountId,
+                    BeneficiaryId = dto.BeneficiaryId,
+                    Amount = dto.Amount,
+                    Currency = dto.Currency,
+                    Description = dto.Description,
+                    Status = "PENDING",
+                    ClientRequestId = dto.ClientRequestId,
+                    CreatedAt = DateTime.UtcNow
+                };
+
+                await _transferRepo.CreateAsync(transfer, tx);
+
+                // Re-check limits inside tx to avoid race
+                var sumTx = await _transferRepo.SumCompletedAmountForDayAsync(dto.FromAccountId, dto.Currency, today);
+                if (sumTx + dto.Amount > limit)
+                {
+                    tx.Rollback();
+                    throw new InvalidOperationException($"Daily limit exceeded for {dto.Currency}");
+                }
+
+                // Update to COMPLETED directly (could be separate update query; here we insert directly as COMPLETED for simplicity)
+                var updateSql = "UPDATE transfers SET status = 'COMPLETED' WHERE id = @Id";
+                await tx.Connection.ExecuteAsync(updateSql, new { Id = transfer.Id }, tx);
+
+                tx.Commit();
+                transfer.Status = "COMPLETED";
+                return transfer;
+            }
+            catch
+            {
+                try { tx.Rollback(); } catch { }
+                throw;
+            }
+        }
+    }
+}

@@ -1,0 +1,50 @@
+2026-05-13 19:11:11.909 -04:00 [INF] Logs directory ensured: C:\Users\Victo\source\repos\BankApp.api\tests\BankApp.api.Tests\bin\Debug\net9.0\logs
+2026-05-13 19:11:11.936 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost/api/v1/beneficiaries - application/json; charset=utf-8 112
+2026-05-13 19:11:11.937 -04:00 [INF] Executing endpoint 'BankApp.api.Controllers.BeneficiariesController.Create (BankApp.api)'
+2026-05-13 19:11:11.941 -04:00 [INF] Route matched with {action = "Create", controller = "Beneficiaries"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(BankApp.api.Application.DTOs.BeneficiaryCreateDto) on controller BankApp.api.Controllers.BeneficiariesController (BankApp.api).
+2026-05-13 19:11:11.947 -04:00 [INF] Executing CreatedAtActionResult, writing value of type 'BankApp.api.Domain.Entities.Beneficiary'.
+2026-05-13 19:11:11.971 -04:00 [INF] Executed action BankApp.api.Controllers.BeneficiariesController.Create (BankApp.api) in 28.7448ms
+2026-05-13 19:11:11.971 -04:00 [INF] Executed endpoint 'BankApp.api.Controllers.BeneficiariesController.Create (BankApp.api)'
+2026-05-13 19:11:11.971 -04:00 [INF] HTTP POST /api/v1/beneficiaries responded 201 in 33.9734 ms
+2026-05-13 19:11:11.971 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost/api/v1/beneficiaries - 201 null application/json; charset=utf-8 35.3964ms
+2026-05-13 19:11:11.974 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost/api/v1/beneficiaries?customerId=cust_demo_01 - null null
+2026-05-13 19:11:11.976 -04:00 [INF] Executing endpoint 'BankApp.api.Controllers.BeneficiariesController.GetByCustomer (BankApp.api)'
+2026-05-13 19:11:12.001 -04:00 [INF] Route matched with {action = "GetByCustomer", controller = "Beneficiaries"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByCustomer(System.String) on controller BankApp.api.Controllers.BeneficiariesController (BankApp.api).
+2026-05-13 19:11:12.008 -04:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+IEnumerableWhereSelectIterator`2[[BankApp.api.Domain.Entities.Beneficiary, BankApp.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[BankApp.api.Domain.Entities.Beneficiary, BankApp.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-13 19:11:12.010 -04:00 [INF] Executed action BankApp.api.Controllers.BeneficiariesController.GetByCustomer (BankApp.api) in 8.2142ms
+2026-05-13 19:11:12.010 -04:00 [INF] Executed endpoint 'BankApp.api.Controllers.BeneficiariesController.GetByCustomer (BankApp.api)'
+2026-05-13 19:11:12.010 -04:00 [INF] HTTP GET /api/v1/beneficiaries responded 200 in 33.4864 ms
+2026-05-13 19:11:12.010 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost/api/v1/beneficiaries?customerId=cust_demo_01 - 200 null application/json; charset=utf-8 35.8945ms
+2026-05-13 19:11:12.014 -04:00 [INF] Request starting HTTP/1.1 PUT http://localhost/api/v1/beneficiaries/9d05ea7b-0a22-42f5-9d31-e7f26d39ff44 - application/json; charset=utf-8 136
+2026-05-13 19:11:12.016 -04:00 [INF] Executing endpoint 'BankApp.api.Controllers.BeneficiariesController.Update (BankApp.api)'
+2026-05-13 19:11:12.019 -04:00 [INF] Route matched with {action = "Update", controller = "Beneficiaries"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.String, BankApp.api.Application.DTOs.BeneficiaryUpdateDto) on controller BankApp.api.Controllers.BeneficiariesController (BankApp.api).
+2026-05-13 19:11:12.028 -04:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-05-13 19:11:12.028 -04:00 [INF] Executed action BankApp.api.Controllers.BeneficiariesController.Update (BankApp.api) in 8.6919ms
+2026-05-13 19:11:12.028 -04:00 [INF] Executed endpoint 'BankApp.api.Controllers.BeneficiariesController.Update (BankApp.api)'
+2026-05-13 19:11:12.028 -04:00 [INF] HTTP PUT /api/v1/beneficiaries/9d05ea7b-0a22-42f5-9d31-e7f26d39ff44 responded 204 in 12.6053 ms
+2026-05-13 19:11:12.028 -04:00 [INF] Request finished HTTP/1.1 PUT http://localhost/api/v1/beneficiaries/9d05ea7b-0a22-42f5-9d31-e7f26d39ff44 - 204 null null 14.2534ms
+2026-05-13 19:11:12.029 -04:00 [INF] Request starting HTTP/1.1 DELETE http://localhost/api/v1/beneficiaries/9d05ea7b-0a22-42f5-9d31-e7f26d39ff44 - null null
+2026-05-13 19:11:12.029 -04:00 [INF] Executing endpoint 'BankApp.api.Controllers.BeneficiariesController.Delete (BankApp.api)'
+2026-05-13 19:11:12.033 -04:00 [INF] Route matched with {action = "Delete", controller = "Beneficiaries"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.String) on controller BankApp.api.Controllers.BeneficiariesController (BankApp.api).
+2026-05-13 19:11:12.035 -04:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-05-13 19:11:12.035 -04:00 [INF] Executed action BankApp.api.Controllers.BeneficiariesController.Delete (BankApp.api) in 1.9098ms
+2026-05-13 19:11:12.035 -04:00 [INF] Executed endpoint 'BankApp.api.Controllers.BeneficiariesController.Delete (BankApp.api)'
+2026-05-13 19:11:12.035 -04:00 [INF] HTTP DELETE /api/v1/beneficiaries/9d05ea7b-0a22-42f5-9d31-e7f26d39ff44 responded 204 in 6.0724 ms
+2026-05-13 19:11:12.035 -04:00 [INF] Request finished HTTP/1.1 DELETE http://localhost/api/v1/beneficiaries/9d05ea7b-0a22-42f5-9d31-e7f26d39ff44 - 204 null null 6.4739ms
+2026-05-13 19:11:12.036 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost/api/v1/beneficiaries/9d05ea7b-0a22-42f5-9d31-e7f26d39ff44 - null null
+2026-05-13 19:11:12.036 -04:00 [INF] Executing endpoint 'BankApp.api.Controllers.BeneficiariesController.GetById (BankApp.api)'
+2026-05-13 19:11:12.041 -04:00 [INF] Route matched with {action = "GetById", controller = "Beneficiaries"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.String) on controller BankApp.api.Controllers.BeneficiariesController (BankApp.api).
+2026-05-13 19:11:12.042 -04:00 [INF] Executing OkObjectResult, writing value of type 'BankApp.api.Domain.Entities.Beneficiary'.
+2026-05-13 19:11:12.043 -04:00 [INF] Executed action BankApp.api.Controllers.BeneficiariesController.GetById (BankApp.api) in 1.87ms
+2026-05-13 19:11:12.043 -04:00 [INF] Executed endpoint 'BankApp.api.Controllers.BeneficiariesController.GetById (BankApp.api)'
+2026-05-13 19:11:12.043 -04:00 [INF] HTTP GET /api/v1/beneficiaries/9d05ea7b-0a22-42f5-9d31-e7f26d39ff44 responded 200 in 7.2046 ms
+2026-05-13 19:11:12.043 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost/api/v1/beneficiaries/9d05ea7b-0a22-42f5-9d31-e7f26d39ff44 - 200 null application/json; charset=utf-8 7.6701ms
+2026-05-13 19:12:56.259 -04:00 [INF] Logs directory ensured: C:\Users\Victo\source\repos\BankApp.api\tests\BankApp.api.Tests\bin\Debug\net9.0\logs
+2026-05-13 19:12:56.565 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost/api/v1/transfers - application/json; charset=utf-8 183
+2026-05-13 19:12:56.610 -04:00 [INF] Executing endpoint 'BankApp.api.Controllers.TransfersController.Create (BankApp.api)'
+2026-05-13 19:12:56.630 -04:00 [INF] Route matched with {action = "Create", controller = "Transfers"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(BankApp.api.Application.DTOs.TransferCreateDto) on controller BankApp.api.Controllers.TransfersController (BankApp.api).
+2026-05-13 19:12:56.661 -04:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-05-13 19:12:56.685 -04:00 [INF] Executed action BankApp.api.Controllers.TransfersController.Create (BankApp.api) in 51.7218ms
+2026-05-13 19:12:56.695 -04:00 [INF] Executed endpoint 'BankApp.api.Controllers.TransfersController.Create (BankApp.api)'
+2026-05-13 19:12:56.698 -04:00 [INF] HTTP POST /api/v1/transfers responded 400 in 91.7833 ms
+2026-05-13 19:12:56.700 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost/api/v1/transfers - 400 null application/problem+json; charset=utf-8 141.2036ms

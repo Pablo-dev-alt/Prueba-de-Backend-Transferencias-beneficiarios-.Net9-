@@ -1,0 +1,87 @@
+﻿### Variables
+# Base URL: http://localhost:5000
+
+### Create beneficiary
+POST http://localhost:5000/api/v1/beneficiaries
+Content-Type: application/json
+
+{
+  "customerId": "cust_demo_01",
+  "alias": "Juan Pérez",
+  "bankCode": "BISA",
+  "accountNumber": "1234567890",
+  "currency": "BOB"
+}
+
+### List beneficiaries by customer
+GET http://localhost:5000/api/v1/beneficiaries?customerId=cust_demo_01
+
+### Get beneficiary by id (replace {id} with real id)
+GET http://localhost:5000/api/v1/beneficiaries/{id}
+
+### Update beneficiary (replace {id})
+PUT http://localhost:5000/api/v1/beneficiaries/{id}
+Content-Type: application/json
+
+{
+  "alias": "Juan Pérez - Sueldo",
+  "bankCode": "BISA",
+  "accountNumber": "1234567890",
+  "currency": "BOB",
+  "updatedAt": "2026-01-05T12:00:00Z"
+}
+
+### Soft-delete beneficiary (replace {id})
+DELETE http://localhost:5000/api/v1/beneficiaries/{id}
+
+### Create transfer (normal)
+POST http://localhost:5000/api/v1/transfers
+Content-Type: application/json
+
+{
+  "customerId": "cust_demo_01",
+  "clientRequestId": "9b4a1c2d-3d2f-4f8a-8f4e-111111111111",
+  "fromAccountId": "acc_demo_bob_01",
+  "beneficiaryId": "ben_demo_01",
+  "amount": 250.50,
+  "currency": "BOB",
+  "description": "Pago alquiler"
+}
+
+### Create transfer (idempotency test - same clientRequestId)
+POST http://localhost:5000/api/v1/transfers
+Content-Type: application/json
+
+{
+  "customerId": "cust_demo_01",
+  "clientRequestId": "9b4a1c2d-3d2f-4f8a-8f4e-111111111111",
+  "fromAccountId": "acc_demo_bob_01",
+  "beneficiaryId": "ben_demo_01",
+  "amount": 250.50,
+  "currency": "BOB",
+  "description": "Pago alquiler - retry"
+}
+
+### Create transfer (exceed daily limit)
+POST http://localhost:5000/api/v1/transfers
+Content-Type: application/json
+
+{
+  "customerId": "cust_demo_01",
+  "clientRequestId": "11111111-2222-3333-4444-555555555555",
+  "fromAccountId": "acc_demo_bob_01",
+  "beneficiaryId": "ben_demo_01",
+  "amount": 25000.00,
+  "currency": "BOB",
+  "description": "Exceed limit test"
+}
+
+### Notes
+# - Reemplaza {id} por el id real de beneficiario devuelto al crear o el seed id (ben_demo_01).
+# - Asegúrate de que la API esté corriendo en http://localhost:5000 o ajusta la URL.
+
+### List transfers (paginated)
+GET http://localhost:5000/api/v1/transfers?customerId=cust_demo_01&page=1&pageSize=10
+
+### Get transfer detail (replace {id})
+GET http://localhost:5000/api/v1/transfers/{id}

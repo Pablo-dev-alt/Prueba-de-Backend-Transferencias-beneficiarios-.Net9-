@@ -1,0 +1,58 @@
+﻿using BankApp.api.Domain.Entities;
+using Dapper;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Threading.Tasks;
+
+namespace BankApp.api.Infrastructure.Repositories
+{
+    public class TransferRepository : ITransferRepository
+    {
+        private readonly Persistence.DbConnectionFactory _factory;
+
+        public TransferRepository(Persistence.DbConnectionFactory factory)
+        {
+            _factory = factory;
+        }
+
+        public async Task<Transfer?> GetByClientRequestIdAsync(string customerId, string clientRequestId)
+        {
+            using var conn = _factory.CreateConnection();
+            var sql = "SELECT * FROM transfers WHERE customer_id=@CustomerId AND client_request_id=@ClientRequestId";
+            return await conn.QueryFirstOrDefaultAsync<Transfer>(sql, new { CustomerId = customerId, ClientRequestId = clientRequestId });
+        }
+
+        public async Task<int> CreateAsync(Transfer transfer, IDbTransaction? tx = null)
+        {
+            var sql = @"INSERT INTO transfers (id, customer_id, from_account_id, beneficiary_id, amount, currency, description, status, client_request_id, created_at)
+                        VALUES (@Id, @CustomerId, @FromAccountId, @BeneficiaryId, @Amount, @Currency, @Description, @Status, @ClientRequestId, @CreatedAt)";
+            if (tx != null)
+            {
+                return await tx.Connection.ExecuteAsync(sql, transfer, tx);
+            }
+            using var conn = _factory.CreateConnection();
+            return await conn.ExecuteAsync(sql, transfer);
+        }
+
+        public async Task<IEnumerable<Transfer>> GetByFilterAsync(string customerId, DateTime? from, DateTime? to, string? status, int skip, int take)
+        {
+            using var conn = _factory.CreateConnection();
+            var sql = @"SELECT * FROM transfers WHERE customer_id=@CustomerId";
+            if (from != null) sql += " AND created_at >= @From";
+            if (to != null) sql += " AND created_at <= @To";
+            if (!string.IsNullOrEmpty(status)) sql += " AND status = @Status";
+            sql += " ORDER BY created_at DESC LIMIT @Skip, @Take";
+            return await conn.QueryAsync<Transfer>(sql, new { CustomerId = customerId, From = from, To = to, Status = status, Skip = skip, Take = take });
+        }
+
+        public async Task<decimal> SumCompletedAmountForDayAsync(string fromAccountId, string currency, DateTime day)
+        {
+            using var conn = _factory.CreateConnection();
+            var start = new DateTime(day.Year, day.Month, day.Day, 0, 0, 0);
+            var end = start.AddDays(1);
+            var sql = @"SELECT COALESCE(SUM(amount),0) FROM transfers WHERE from_account_id=@FromAccountId AND currency=@Currency AND status='COMPLETED' AND created_at >= @Start AND created_at < @End";
+            return await conn.ExecuteScalarAsync<decimal>(sql, new { FromAccountId = fromAccountId, Currency = currency, Start = start, End = end });
+        }
+    }
+}

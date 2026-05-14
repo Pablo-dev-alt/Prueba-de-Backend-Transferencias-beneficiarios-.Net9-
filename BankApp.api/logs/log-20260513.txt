@@ -1,0 +1,6 @@
+2026-05-13 16:43:36.090 -04:00 [INF] Now listening on: http://localhost:5000
+2026-05-13 16:43:36.241 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-13 16:43:36.251 -04:00 [INF] Hosting environment: Development
+2026-05-13 16:43:36.257 -04:00 [INF] Content root path: C:\Users\Victo\source\repos\BankApp.api\BankApp.api
+2026-05-13 16:45:19.300 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2026-05-13 16:45:19.572 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 276.7844ms

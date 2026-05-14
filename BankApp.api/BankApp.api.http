@@ -1,0 +1,133 @@
+@host = http://localhost:5000
+@customerId = cust_demo_01
+@bobAccountId = acc_demo_bob_01
+@usdAccountId = acc_demo_usd_01
+@bobBeneficiaryId = ben_demo_01
+@usdBeneficiaryId = ben_demo_02
+
+### Swagger JSON
+GET {{host}}/swagger/v1/swagger.json
+Accept: application/json
+
+### Account limits - BOB
+GET {{host}}/api/v1/accounts/{{bobAccountId}}/limits?currency=BOB
+Accept: application/json
+
+### Account limits - USD
+GET {{host}}/api/v1/accounts/{{usdAccountId}}/limits?currency=USD
+Accept: application/json
+
+### Create beneficiary
+POST {{host}}/api/v1/beneficiaries
+Content-Type: application/json
+Accept: application/json
+
+{
+  "customerId": "{{customerId}}",
+  "alias": "Proveedor Demo",
+  "bankCode": "BISA",
+  "accountNumber": "1234567890",
+  "currency": "BOB"
+}
+
+### List beneficiaries by customer
+GET {{host}}/api/v1/beneficiaries?customerId={{customerId}}
+Accept: application/json
+
+### Get seeded BOB beneficiary
+GET {{host}}/api/v1/beneficiaries/{{bobBeneficiaryId}}
+Accept: application/json
+
+### Update seeded BOB beneficiary
+# Tip: first run "Get seeded BOB beneficiary" and copy its updatedAt value here.
+PUT {{host}}/api/v1/beneficiaries/{{bobBeneficiaryId}}
+Content-Type: application/json
+Accept: application/json
+
+{
+  "alias": "Juan Perez - Sueldo",
+  "bankCode": "BISA",
+  "accountNumber": "1234567890",
+  "currency": "BOB",
+  "updatedAt": "2026-01-05T12:00:00Z"
+}
+
+### Soft-delete seeded USD beneficiary
+# Use with care: this marks ben_demo_02 as inactive in your local database.
+DELETE {{host}}/api/v1/beneficiaries/{{usdBeneficiaryId}}
+Accept: application/json
+
+### Create transfer - BOB
+POST {{host}}/api/v1/transfers
+Content-Type: application/json
+Accept: application/json
+
+{
+  "customerId": "{{customerId}}",
+  "clientRequestId": "http-bob-transfer-001",
+  "fromAccountId": "{{bobAccountId}}",
+  "beneficiaryId": "{{bobBeneficiaryId}}",
+  "amount": 250.50,
+  "currency": "BOB",
+  "description": "Pago alquiler"
+}
+
+### Create transfer again - idempotency check
+# Expected: 200 OK with the same transfer returned by the previous request.
+POST {{host}}/api/v1/transfers
+Content-Type: application/json
+Accept: application/json
+
+{
+  "customerId": "{{customerId}}",
+  "clientRequestId": "http-bob-transfer-001",
+  "fromAccountId": "{{bobAccountId}}",
+  "beneficiaryId": "{{bobBeneficiaryId}}",
+  "amount": 250.50,
+  "currency": "BOB",
+  "description": "Pago alquiler retry"
+}
+
+### Create transfer - exceeds BOB daily limit
+# Expected: 400 application/problem+json
+POST {{host}}/api/v1/transfers
+Content-Type: application/json
+Accept: application/problem+json
+
+{
+  "customerId": "{{customerId}}",
+  "clientRequestId": "http-bob-limit-001",
+  "fromAccountId": "{{bobAccountId}}",
+  "beneficiaryId": "{{bobBeneficiaryId}}",
+  "amount": 25000.00,
+  "currency": "BOB",
+  "description": "Daily limit test"
+}
+
+### Create transfer - USD
+POST {{host}}/api/v1/transfers
+Content-Type: application/json
+Accept: application/json
+
+{
+  "customerId": "{{customerId}}",
+  "clientRequestId": "http-usd-transfer-001",
+  "fromAccountId": "{{usdAccountId}}",
+  "beneficiaryId": "{{usdBeneficiaryId}}",
+  "amount": 100.00,
+  "currency": "USD",
+  "description": "USD demo payment"
+}
+
+### List transfers - paginated
+GET {{host}}/api/v1/transfers?customerId={{customerId}}&page=1&pageSize=20
+Accept: application/json
+
+### List completed transfers - filtered
+GET {{host}}/api/v1/transfers?customerId={{customerId}}&status=COMPLETED&page=1&pageSize=20
+Accept: application/json
+
+### Get transfer detail
+# Replace the id with one returned by a create/list transfer request.
+GET {{host}}/api/v1/transfers/replace-with-transfer-id
+Accept: application/json
